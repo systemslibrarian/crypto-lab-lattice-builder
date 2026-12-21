@@ -207,3 +207,14 @@ The Pages build job runs both commands before deployment.
 [MIT](LICENSE) © 2026 Paul Clark.
 
 One caveat worth repeating outside the exhibit: the ML-KEM implementation in `src/keccak.ts`, `src/mlkem-poly.ts` and `src/mlkem.ts` is correct against NIST's published vectors but is written to be read, not to be deployed. It makes no attempt to run in constant time, so it leaks timing information and must not be used to protect anything real. Use a reviewed library for that.
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **ML-KEM standard.** National Institute of Standards and Technology (US). Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203, 2024. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203). The defining standard for the separate full-size key-encapsulation exhibit.
+- **SHA-3 and SHAKE.** National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015. [doi:10.6028/NIST.FIPS.202](https://doi.org/10.6028/NIST.FIPS.202). Reference for the SHA-3 and SHAKE functions used by the ML-KEM implementation.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

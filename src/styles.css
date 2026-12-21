@@ -827,3 +827,20 @@ button:focus-visible,a:focus-visible,summary:focus-visible { outline:2px solid v
 .round-lesson{margin:18px 0;padding:16px;border:1px solid #93d8bd55;border-radius:10px;background:#93d8bd0b;font-size:.85rem;line-height:1.6;color:var(--paper)}
 .round-lesson strong{display:block;margin-bottom:7px;color:#b8f3d9;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase}
 .round-lesson p{margin:0}
+
+#further-reading, #further-reading * { box-sizing: border-box; }
+#further-reading {
+  width: calc(100% - 2rem);
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--paper);
+  overflow-wrap: anywhere;
+}
+#further-reading h2 { margin-top: 0; }
+#further-reading ul { padding-left: 1.25rem; }
+#further-reading li + li { margin-top: 0.9rem; }
+#further-reading a { color: var(--mint); text-decoration: underline; text-underline-offset: 0.12em; }
