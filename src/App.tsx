@@ -514,7 +514,7 @@ export default function Home() {
       <section className="game-section" id="game" ref={gameRef}>
         <header className="game-intro">
           <p className="eyebrow">CRYPTOGRAPHY LAB · FIND THE SIGNAL · FLY THE LATTICE</p>
-          <h1>Eight dots.<br />Take the nearest.</h1>
+          <h2>Eight dots.<br />Take the nearest.</h2>
           <p>Three fields have lost their signal. Tune the dials, lock onto the nearest dot, and bring them back online. Chase a gold run, or jump into Vector Flight and pilot your own route through the lattice.</p>
         </header>
 
@@ -781,13 +781,7 @@ export default function Home() {
 
       <ExpertMode />
 
-      <nav className="learning-links" aria-label="Explore further"><a href="#game">Signal puzzle</a><a href="#vector-flight">Vector Flight</a><a href="#basis-match">Basis Match</a><a href="#advanced">Toy keys &amp; real ML-KEM</a><a href="#expert">Explore basis changes</a></nav>
-
-      <footer>
-        <a className="brand" href="#game" aria-label="Lattice Builder home"><span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span><span>LATTICE / BUILDER</span></a>
-        <p>A playable introduction to the Shortest Vector Problem.</p>
-        <a href="#game">RUN IT AGAIN ↑</a>
-      </footer>
+      <p className="run-again">A playable introduction to the Shortest Vector Problem. <a href="#game">RUN IT AGAIN ↑</a></p>
     </main>
   );
 }

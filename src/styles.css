@@ -8,6 +8,7 @@
   --coral: #ff735b;
   --paper: #edf3e9;
   --muted: #88a39f;
+  --accent: #69e8d1;
 }
 
 * { box-sizing: border-box; }
@@ -69,7 +70,7 @@ button, a, input[type="range"] { -webkit-tap-highlight-color: transparent; }
 .game-intro { container-type:inline-size; display:grid; grid-template-columns:.85fr 1.35fr 1fr; align-items:end; margin-bottom:46px; }
 .game-intro .eyebrow { align-self:start; padding-top:11px; }
 .eyebrow { margin:0; color:var(--mint-bright); font-size:10px; font-weight:800; letter-spacing:.24em; }
-.game-intro h1 { margin:0; max-width:680px; color:#f5f7ed; font-size:clamp(42px,5.4cqw,72px); line-height:.88; letter-spacing:-.055em; text-transform:uppercase; }
+.game-intro h2 { margin:0; max-width:680px; color:#f5f7ed; font-size:clamp(42px,5.4cqw,72px); line-height:.88; letter-spacing:-.055em; text-transform:uppercase; }
 .game-intro>p:last-child { margin:0 0 3px auto; max-width:335px; color:#9bb0ac; font-family:Arial,sans-serif; font-size:15px; line-height:1.65; }
 
 .game-frame { border:1px solid rgba(178,221,210,.22); background:rgba(8,20,24,.82); box-shadow:0 40px 110px rgba(0,0,0,.34); }
@@ -210,9 +211,8 @@ input[type="range"]::-moz-range-thumb { width:11px; height:11px; border:4px soli
 .honesty-note span { color:var(--amber); font-size:9px; font-weight:900; letter-spacing:.2em; }
 .honesty-note p { max-width:930px; margin:0; color:#78918d; font-family:Arial,sans-serif; font-size:12px; line-height:1.65; }
 
-footer { max-width:1420px; min-height:100px; margin:0 auto; padding:0 38px; display:grid; grid-template-columns:1fr 1fr 1fr; align-items:center; border-top:1px solid var(--line); }
-footer p { color:#55726d; font-family:Arial,sans-serif; font-size:11px; text-align:center; }
-footer>a:last-child { color:#7e9a95; font-size:9px; font-weight:800; letter-spacing:.17em; text-align:right; text-decoration:none; }
+.run-again { max-width:1420px; margin:0 auto; padding:28px 38px 40px; border-top:1px solid var(--line); color:#9bb0ac; font-family:Arial,sans-serif; font-size:12px; text-align:center; }
+.run-again a { margin-left:10px; color:var(--mint); font-size:11px; font-weight:800; letter-spacing:.17em; text-decoration:none; }
 
 @media (max-width:1000px) {
   .game-intro,.lesson-heading { grid-template-columns:1fr 1.4fr; gap:25px; }
@@ -227,7 +227,7 @@ footer>a:last-child { color:#7e9a95; font-size:9px; font-weight:800; letter-spac
   .topbar-meta { display:none; }
   .game-section,.lesson-section { padding:58px 20px 76px; }
   .game-intro,.lesson-heading { display:block; }
-  .game-intro h1,.lesson-heading h2 { margin-top:20px; }
+  .game-intro h2,.lesson-heading h2 { margin-top:20px; }
   .game-intro>p:last-child,.lesson-heading>p:last-child { margin:24px 0 0; }
   .game-grid { grid-template-columns:1fr; }
   .field-panel { min-height:560px; border-right:0; border-bottom:1px solid var(--line); }
@@ -237,12 +237,11 @@ footer>a:last-child { color:#7e9a95; font-size:9px; font-weight:800; letter-spac
   .lesson-grid article+article { border-top:1px solid var(--line); }
   .lesson-icon { margin-bottom:25px; }
   .honesty-note { grid-template-columns:1fr; gap:15px; }
-  footer { padding:28px 20px; grid-template-columns:1fr auto; }
-  footer p { display:none; }
+  .run-again { padding:24px 20px 32px; }
 }
 
 @media (max-width:520px) {
-  .game-intro h1 { font-size:clamp(30px,12.5cqw,42px); }
+  .game-intro h2 { font-size:clamp(30px,12.5cqw,42px); }
   .game-hud { grid-template-columns:1fr 1fr; gap:10px; }
   .progress-track { grid-column:1/-1; grid-row:2; margin-bottom:12px; }
   .field-panel { min-height:490px; }
@@ -251,7 +250,6 @@ footer>a:last-child { color:#7e9a95; font-size:9px; font-weight:800; letter-spac
   .instruction-strip { grid-template-columns:1fr; }
   .instruction-strip>div+div { border-left:0; border-top:1px solid var(--line); }
   .completion-card { padding:27px 22px; }
-  footer .brand span:last-child { display:none; }
 }
 
 @media (prefers-reduced-motion:reduce) {
@@ -673,7 +671,7 @@ footer>a:last-child { color:#7e9a95; font-size:9px; font-weight:800; letter-spac
 @keyframes restored { from { transform:scale(.3); opacity:1; } to { transform:scale(6); opacity:0; } }
 .field-restored { background:radial-gradient(ellipse at center,rgba(118,240,178,.09),transparent 65%); }
 button:focus-visible,a:focus-visible,summary:focus-visible { outline:2px solid var(--amber); outline-offset:4px; }
-.flight-section { max-width:1420px; margin:auto; padding:64px 38px; border-top:1px solid var(--line); scroll-margin-top:20px; }
+.flight-section { max-width:1420px; margin:auto; padding:64px 38px; border-top:1px solid var(--line); }
 .flight-heading { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:26px; }
 .flight-heading h2 { margin:12px 0; font-size:clamp(38px,5vw,64px); letter-spacing:-.045em; text-transform:uppercase; }
 .flight-heading p:not(.eyebrow) { color:#b0c6bf; font:16px/1.6 Arial,sans-serif; margin:0; }
@@ -731,8 +729,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible { outline:2px solid v
 .flight-result p { color:#d6d6be; font:14px/1.5 Arial,sans-serif; }
 .flight-result .primary-button { margin-top:15px; }
 .flight-save-note { color:#a3bab0; font:12px/1.6 Arial,sans-serif; }
-.learning-links { display:flex; flex-wrap:wrap; justify-content:center; gap:24px; padding:25px; border-top:1px solid var(--line); }
-.learning-links a { color:var(--mint); font:13px Arial,sans-serif; text-underline-offset:4px; }
 @media(max-width:1000px) {
   .flight-layout { grid-template-columns:1fr; }
   .flight-controls { border-left:0; border-top:1px solid var(--line); }
@@ -763,7 +759,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible { outline:2px solid v
 }
 
 /* Basis Match: three competing maps, one infinite lattice. */
-.match-section { max-width:1420px; margin:auto; padding:64px 38px; border-top:1px solid var(--line); scroll-margin-top:20px; }
+.match-section { max-width:1420px; margin:auto; padding:64px 38px; border-top:1px solid var(--line); }
 .match-progress { display:grid; grid-template-columns:repeat(6,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
 .match-progress>span { display:grid; gap:8px; align-content:start; padding:16px; background:#0b191e; color:var(--amber); font:17px ui-monospace,monospace; }
 .match-progress small { color:#b0c6bf; font:11px/1.4 Arial,sans-serif; }
@@ -828,19 +824,174 @@ button:focus-visible,a:focus-visible,summary:focus-visible { outline:2px solid v
 .round-lesson strong{display:block;margin-bottom:7px;color:#b8f3d9;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase}
 .round-lesson p{margin:0}
 
-#further-reading, #further-reading * { box-sizing: border-box; }
-#further-reading {
-  width: calc(100% - 2rem);
-  max-width: 1100px;
-  margin: 1.5rem auto;
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--panel);
-  color: var(--paper);
-  overflow-wrap: anywhere;
+
+/* The page column (index.html #app): hero, exhibit strip, the view's exhibits, Further reading, Related demos and the
+   scripture footer. Beacon Run's column rule (1280px, 32px gutters; 1400px on very wide screens, 16px on a phone) and
+   its background moved here from .br-shell, so <main> and the three closing blocks share one column. The original
+   view (?mode=classic) keeps its full-width <main>, whose sections carry their own 1420px column with 38px gutters
+   (20px on a phone); the blocks outside <main> take that same column. */
+.page-column {
+  --surface: #121c31;
+  --text: #f4f5ff;
+  --text-dim: #b6c4dc;
+  --border: #34425f;
+  --control-border: #6b7c9b;
+  box-sizing: border-box;
+  display: flow-root;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+  outline: none;
+  background: #0b1020;
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
 }
-#further-reading h2 { margin-top: 0; }
-#further-reading ul { padding-left: 1.25rem; }
-#further-reading li + li { margin-top: 0.9rem; }
-#further-reading a { color: var(--mint); text-decoration: underline; text-underline-offset: 0.12em; }
+@media (min-width: 1600px) { .page-column { max-width: 1400px; } }
+@media (max-width: 720px) { .page-column { padding: 0 16px; } }
+.page-column[data-view="classic"] {
+  --surface: var(--panel);
+  --text: var(--paper);
+  --text-dim: #9bb0ac;
+  --border: rgba(190, 223, 216, .16);
+  --control-border: #5f817b;
+  max-width: none;
+  padding: 0;
+  background: none;
+  font-family: inherit;
+}
+.page-column[data-view="classic"] > :is(.cl-hero, #further-reading, .related-demos, .scripture-footer),
+.page-column[data-view="classic"] > #root > .exhibit-strip {
+  width: min(1344px, calc(100% - 76px));
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 780px) {
+  .page-column[data-view="classic"] > :is(.cl-hero, #further-reading, .related-demos, .scripture-footer),
+  .page-column[data-view="classic"] > #root > .exhibit-strip { width: calc(100% - 40px); }
+}
+
+/* Every strip target clears the sticky top bar. */
+:is(#beacon-run, #game, #signal-game, #vector-flight, #basis-match, #behind-the-puzzle, #advanced, #expert) { scroll-margin-top: 76px; }
+
+/* The hero (audits/_MASTER-TEMPLATE.md 3.1). */
+.cl-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: clamp(1rem, 4vw, 3rem);
+  flex-wrap: wrap;
+  margin: clamp(1rem, 3vw, 2rem) 0 1.5rem;
+  padding: 1.25rem 0 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.cl-hero-main { flex: 1 1 22rem; min-width: min(100%, 20rem); }
+.cl-hero-title { margin: 0; color: var(--text); font-size: clamp(1.6rem, 3.8vw, 2.7rem); font-weight: 700; line-height: 1.1; letter-spacing: .01em; }
+.cl-hero-sub { margin: .4rem 0 0; color: var(--accent); font-size: clamp(.9rem, 1.6vw, 1.05rem); letter-spacing: .01em; }
+.cl-hero-desc { margin: .55rem 0 0; max-width: 64ch; color: var(--text-dim); font-size: 1rem; line-height: 1.5; }
+.cl-hero-why {
+  flex: 0 1 min(40%, 26rem);
+  min-width: min(100%, 15rem);
+  padding: .85rem 1.05rem;
+  border: 1px solid var(--control-border);
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--accent) 8%, var(--surface));
+}
+.cl-hero-why-label { display: block; color: var(--accent); font-size: .68rem; font-weight: 700; letter-spacing: .14em; }
+.cl-hero-why-text { margin: .35rem 0 0; color: var(--text); font-size: .95rem; line-height: 1.5; }
+@media (max-width: 640px) {
+  .cl-hero { flex-direction: column; }
+  .cl-hero-main { flex-basis: auto; min-width: 0; }
+  .cl-hero-why { flex-basis: auto; width: 100%; }
+}
+
+/* The strip. --strip-line is the cell boundary: map it to the lab's control-border colour, which must reach 3:1
+   against the page background and against a cell, hovered or not (the lab's non-text contrast gate measures it).
+   Each cell draws its own top and left line; the list draws the right and bottom edge, so every cell keeps a 3:1 edge. */
+.exhibit-strip { --strip-line: var(--control-border, var(--border-strong, var(--border))); margin: 1.25rem 0; }
+.exhibit-strip > ol,
+.exhibit-strip[role="tablist"] {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  list-style: none;
+  border-right: 1px solid var(--strip-line);
+  border-bottom: 1px solid var(--strip-line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.exhibit-strip > ol { margin: 0; }
+.exhibit-strip > ol > li { display: flex; }
+.exhibit-strip-item {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-height: 3.25rem;
+  margin: 0;
+  padding: .65rem .7rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  box-shadow: inset 1px 1px 0 var(--strip-line);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: .8rem;
+  line-height: 1.25;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.exhibit-strip-num { display: block; margin-bottom: .2rem; color: var(--text-dim); font-size: .68rem; letter-spacing: .08em; }
+.exhibit-strip-item:hover { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.exhibit-strip-item:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.exhibit-strip-item[aria-selected="true"],
+.exhibit-strip-item[aria-current="true"] { border-bottom-color: var(--accent); }
+.exhibit-strip-item[aria-selected="true"] .exhibit-strip-num { color: var(--accent); }
+@media (max-width: 760px) {
+  .exhibit-strip > ol,
+  .exhibit-strip[role="tablist"] { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* An odd last cell takes the whole row. */
+  .exhibit-strip > ol > li:last-child:nth-child(odd),
+  .exhibit-strip[role="tablist"] > .exhibit-strip-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* The end of the page: Further reading, Related demos and the verse. */
+#further-reading,
+.related-demos,
+.scripture-footer { box-sizing: border-box; }
+#further-reading {
+  margin: 2.5rem 0 1.5rem;
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+#further-reading h2,
+.related-demos h2 { margin: 0 0 .5rem; font-size: 1.3rem; line-height: 1.3; }
+#further-reading > p { margin: 0 0 .85rem; color: var(--text-dim); line-height: 1.55; }
+#further-reading ul { display: grid; gap: .65rem; margin: 0; padding-left: 1.25rem; }
+#further-reading li { line-height: 1.55; overflow-wrap: anywhere; }
+#further-reading a,
+.scripture-footer a { color: var(--accent); text-decoration: underline; text-underline-offset: .12em; }
+.related-demos { margin: 0 0 1.5rem; }
+.related-demos ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.related-demos a {
+  display: inline-block;
+  padding: .4rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+}
+.related-demos a:hover,
+.related-demos a:focus-visible { border-color: var(--accent); text-decoration: underline; }
+.scripture-footer { margin: 0; padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--border); color: var(--text-dim); text-align: center; }
+.scripture-footer p { margin: .35rem 0; line-height: 1.55; }
+@media (max-width: 480px) {
+  #further-reading { padding: 1rem .9rem .85rem; }
+}
