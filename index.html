@@ -42,14 +42,32 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Standards for the full-size key-encapsulation and hash-function implementation shown in the separate ML-KEM exhibit.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>ML-KEM standard.</strong> National Institute of Standards and Technology (US). Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203, 2024. <a href="https://doi.org/10.6028/NIST.FIPS.203" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.203</a>. The defining standard for the separate full-size key-encapsulation exhibit.</li>
-      <li role="listitem"><strong>SHA-3 and SHAKE.</strong> National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015. <a href="https://doi.org/10.6028/NIST.FIPS.202" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.202</a>. Reference for the SHA-3 and SHAKE functions used by the ML-KEM implementation.</li>
+      <li><strong>Original LLL lattice-reduction paper.</strong> Arjen K. Lenstra, Hendrik W. Lenstra Jr. and László Lovász. Factoring polynomials with rational coefficients. Mathematische Annalen 261(4), 515–534, 1982. <a href="https://doi.org/10.1007/BF01457454" target="_blank" rel="noopener noreferrer">doi:10.1007/BF01457454</a>. Introduces the basis-reduction algorithm now called LLL, as a step in factoring polynomials with rational coefficients; Expert mode&#39;s move from the long, nearly parallel public basis to the short one is lattice reduction, and this was the first polynomial-time reduction algorithm for lattices of any dimension.</li>
+      <li><strong>Good-basis, bad-basis trapdoor (GGH).</strong> Oded Goldreich, Shafi Goldwasser and Shai Halevi. Public-key cryptosystems from lattice reduction problems. Advances in Cryptology (CRYPTO &#39;97), LNCS 1294, 112–131, 1997. <a href="https://doi.org/10.1007/BFb0052231" target="_blank" rel="noopener noreferrer">doi:10.1007/BFb0052231</a>. Proposes a trapdoor one-way function, with public-key encryption and signatures built on it, whose security rests on the difficulty of lattice-reduction problems; its trapdoor is a short basis kept secret while a skewed basis of the same lattice is published, the two descriptions that Expert mode compares by rounding 400 targets.</li>
+      <li><strong>Survey of the Learning with Errors problem.</strong> Oded Regev. The Learning with Errors Problem. Invited survey, 2010 IEEE 25th Annual Conference on Computational Complexity (CCC), 191–204, 2010. <a href="https://doi.org/10.1109/CCC.2010.26" target="_blank" rel="noopener noreferrer">doi:10.1109/CCC.2010.26</a>. Describes the Learning with Errors problem, its hardness and its cryptographic applications; Advanced mode&#39;s toy public value t = A·s + e, where a small error hides the secret, is a small module instance of this problem, the family ML-KEM is built on.</li>
+      <li><strong>Concrete cost of the attacks on LWE.</strong> Martin R. Albrecht, Rachel Player and Sam Scott. On the concrete hardness of Learning with Errors. Journal of Mathematical Cryptology 9(3), 169–203, 2015. <a href="https://doi.org/10.1515/jmc-2015-0016" target="_blank" rel="noopener noreferrer">doi:10.1515/jmc-2015-0016</a>. Collects the published algorithms for solving LWE, reviews the lattice-reduction step several of them need, and estimates the resources each takes for concrete and small-secret instances; Advanced mode&#39;s search over all 6,561 toy keys is the simplest such attack, and its scaling table says why a real estimate needs an attack model like the ones costed here.</li>
+      <li><strong>ML-KEM standard.</strong> National Institute of Standards and Technology (US). Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203, 2024. <a href="https://doi.org/10.6028/NIST.FIPS.203" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.203</a>. The defining standard for the separate full-size key-encapsulation exhibit.</li>
+      <li><strong>SHA-3 and SHAKE.</strong> National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015. <a href="https://doi.org/10.6028/NIST.FIPS.202" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.202</a>. Reference for the SHA-3 and SHAKE functions used by the ML-KEM implementation.</li>
+      <li><strong>Timing attacks on Kyber implementations.</strong> Daniel J. Bernstein, Karthikeyan Bhargavan, Shivam Bhasin, Anupam Chattopadhyay, Tee Kiah Chia, Matthias J. Kannwischer, Franziskus Kiefer, Thales Bandiera Paiva, Prasanna Ravi and Goutam Tamvada. KyberSlash: Exploiting secret-dependent division timings in Kyber implementations. IACR Transactions on Cryptographic Hardware and Embedded Systems 2025(2), 209–234, 2025. <a href="https://doi.org/10.46586/tches.v2025.i2.209-234" target="_blank" rel="noopener noreferrer">doi:10.46586/tches.v2025.i2.209-234</a>. Recovers Kyber secret keys from secret-dependent division timings in several implementations, the official reference code among them, on a Raspberry Pi 2 and an Arm Cortex-M4; it shows what the lab&#39;s warning means when it says its own ML-KEM code is not constant time and must not protect anything real.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-lattice-gentle/">Lattice Gentle</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-lll-break/">LLL Break</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-ggh-trapdoor/">GGH Trapdoor</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-kyber-vault/">Kyber Vault</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <script type="module" src="/src/main.tsx"></script>
   </body>

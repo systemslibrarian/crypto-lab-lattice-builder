@@ -1,5 +1,37 @@
 [
   {
+    "label": "Original LLL lattice-reduction paper",
+    "citation": "Arjen K. Lenstra, Hendrik W. Lenstra Jr. and László Lovász. Factoring polynomials with rational coefficients. Mathematische Annalen 261(4), 515–534, 1982.",
+    "doi": "10.1007/BF01457454",
+    "catalogId": "CL18637",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces the basis-reduction algorithm now called LLL, as a step in factoring polynomials with rational coefficients; Expert mode's move from the long, nearly parallel public basis to the short one is lattice reduction, and this was the first polynomial-time reduction algorithm for lattices of any dimension."
+  },
+  {
+    "label": "Good-basis, bad-basis trapdoor (GGH)",
+    "citation": "Oded Goldreich, Shafi Goldwasser and Shai Halevi. Public-key cryptosystems from lattice reduction problems. Advances in Cryptology (CRYPTO '97), LNCS 1294, 112–131, 1997.",
+    "doi": "10.1007/BFb0052231",
+    "catalogId": "CL10120",
+    "checkedUtc": "2026-12-23",
+    "note": "Proposes a trapdoor one-way function, with public-key encryption and signatures built on it, whose security rests on the difficulty of lattice-reduction problems; its trapdoor is a short basis kept secret while a skewed basis of the same lattice is published, the two descriptions that Expert mode compares by rounding 400 targets."
+  },
+  {
+    "label": "Survey of the Learning with Errors problem",
+    "citation": "Oded Regev. The Learning with Errors Problem. Invited survey, 2010 IEEE 25th Annual Conference on Computational Complexity (CCC), 191–204, 2010.",
+    "doi": "10.1109/CCC.2010.26",
+    "catalogId": "CL35685",
+    "checkedUtc": "2026-12-23",
+    "note": "Describes the Learning with Errors problem, its hardness and its cryptographic applications; Advanced mode's toy public value t = A·s + e, where a small error hides the secret, is a small module instance of this problem, the family ML-KEM is built on."
+  },
+  {
+    "label": "Concrete cost of the attacks on LWE",
+    "citation": "Martin R. Albrecht, Rachel Player and Sam Scott. On the concrete hardness of Learning with Errors. Journal of Mathematical Cryptology 9(3), 169–203, 2015.",
+    "doi": "10.1515/jmc-2015-0016",
+    "catalogId": "EP2015-0046",
+    "checkedUtc": "2026-12-23",
+    "note": "Collects the published algorithms for solving LWE, reviews the lattice-reduction step several of them need, and estimates the resources each takes for concrete and small-secret instances; Advanced mode's search over all 6,561 toy keys is the simplest such attack, and its scaling table says why a real estimate needs an attack model like the ones costed here."
+  },
+  {
     "label": "ML-KEM standard",
     "citation": "National Institute of Standards and Technology (US). Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203, 2024.",
     "doi": "10.6028/NIST.FIPS.203",
@@ -14,5 +46,13 @@
     "catalogId": "CL11472",
     "checkedUtc": "2026-12-21",
     "note": "Reference for the SHA-3 and SHAKE functions used by the ML-KEM implementation."
+  },
+  {
+    "label": "Timing attacks on Kyber implementations",
+    "citation": "Daniel J. Bernstein, Karthikeyan Bhargavan, Shivam Bhasin, Anupam Chattopadhyay, Tee Kiah Chia, Matthias J. Kannwischer, Franziskus Kiefer, Thales Bandiera Paiva, Prasanna Ravi and Goutam Tamvada. KyberSlash: Exploiting secret-dependent division timings in Kyber implementations. IACR Transactions on Cryptographic Hardware and Embedded Systems 2025(2), 209–234, 2025.",
+    "doi": "10.46586/tches.v2025.i2.209-234",
+    "catalogId": "CL174",
+    "checkedUtc": "2026-12-23",
+    "note": "Recovers Kyber secret keys from secret-dependent division timings in several implementations, the official reference code among them, on a Raspberry Pi 2 and an Arm Cortex-M4; it shows what the lab's warning means when it says its own ML-KEM code is not constant time and must not protect anything real."
   }
 ]

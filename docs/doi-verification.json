@@ -42,6 +42,99 @@
       "officialSource": "https://csrc.nist.gov/pubs/fips/202/final",
       "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.202",
       "note": null
+    },
+    {
+      "catalogId": "CL18637",
+      "doi": "10.1007/BF01457454",
+      "title": "Factoring polynomials with rational coefficients",
+      "authors": [
+        "Arjen K. Lenstra",
+        "Hendrik W. Lenstra Jr.",
+        "László Lovász"
+      ],
+      "year": "1982",
+      "venue": "Mathematische Annalen",
+      "volume": "261",
+      "issue": "4",
+      "pages": "515-534",
+      "citation": "Arjen K. Lenstra, Hendrik W. Lenstra Jr. and László Lovász. Factoring polynomials with rational coefficients. Mathematische Annalen 261(4), 515–534, 1982.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bf01457454"
+    },
+    {
+      "catalogId": "CL10120",
+      "doi": "10.1007/BFb0052231",
+      "title": "Public-key cryptosystems from lattice reduction problems",
+      "authors": [
+        "Oded Goldreich",
+        "Shafi Goldwasser",
+        "Shai Halevi"
+      ],
+      "year": "1997",
+      "venue": "Advances in Cryptology - CRYPTO '97 (Lecture Notes in Computer Science)",
+      "pages": "112-131",
+      "citation": "Oded Goldreich, Shafi Goldwasser and Shai Halevi. Public-key cryptosystems from lattice reduction problems. Advances in Cryptology (CRYPTO '97), LNCS 1294, 112–131, 1997.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0052231",
+      "note": "The catalog row gives 1996, the year of the IACR ePrint posting 1996/016; this DOI is the CRYPTO '97 proceedings version, dated 1997 by OpenAlex."
+    },
+    {
+      "catalogId": "CL35685",
+      "doi": "10.1109/CCC.2010.26",
+      "title": "The Learning with Errors Problem (Invited Survey)",
+      "authors": [
+        "Oded Regev"
+      ],
+      "year": "2010",
+      "venue": "2010 IEEE 25th Annual Conference on Computational Complexity",
+      "pages": "191-204",
+      "citation": "Oded Regev. The Learning with Errors Problem. Invited survey, 2010 IEEE 25th Annual Conference on Computational Complexity (CCC), 191–204, 2010.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/ccc.2010.26"
+    },
+    {
+      "catalogId": "EP2015-0046",
+      "doi": "10.1515/jmc-2015-0016",
+      "title": "On the concrete hardness of Learning with Errors",
+      "authors": [
+        "Martin R. Albrecht",
+        "Rachel Player",
+        "Sam Scott"
+      ],
+      "year": "2015",
+      "venue": "Journal of Mathematical Cryptology",
+      "volume": "9",
+      "issue": "3",
+      "pages": "169-203",
+      "citation": "Martin R. Albrecht, Rachel Player and Sam Scott. On the concrete hardness of Learning with Errors. Journal of Mathematical Cryptology 9(3), 169–203, 2015.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1515/jmc-2015-0016"
+    },
+    {
+      "catalogId": "CL174",
+      "doi": "10.46586/tches.v2025.i2.209-234",
+      "title": "KyberSlash: Exploiting secret-dependent division timings in Kyber implementations",
+      "authors": [
+        "Daniel J. Bernstein",
+        "Karthikeyan Bhargavan",
+        "Shivam Bhasin",
+        "Anupam Chattopadhyay",
+        "Tee Kiah Chia",
+        "Matthias J. Kannwischer",
+        "Franziskus Kiefer",
+        "Thales Bandiera Paiva",
+        "Prasanna Ravi",
+        "Goutam Tamvada"
+      ],
+      "year": "2025",
+      "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+      "volume": "2025",
+      "issue": "2",
+      "pages": "209-234",
+      "citation": "Daniel J. Bernstein, Karthikeyan Bhargavan, Shivam Bhasin, Anupam Chattopadhyay, Tee Kiah Chia, Matthias J. Kannwischer, Franziskus Kiefer, Thales Bandiera Paiva, Prasanna Ravi and Goutam Tamvada. KyberSlash: Exploiting secret-dependent division timings in Kyber implementations. IACR Transactions on Cryptographic Hardware and Embedded Systems 2025(2), 209–234, 2025.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.46586/tches.v2025.i2.209-234",
+      "note": "The catalog row gives 2024, the year of the IACR ePrint posting 2024/1049; this DOI is the TCHES 2025(2) version, dated 2025 by OpenAlex."
     }
   ]
 }
