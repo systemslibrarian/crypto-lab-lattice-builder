@@ -5,7 +5,7 @@
     "doi": "10.1007/BF01457454",
     "catalogId": "CL18637",
     "checkedUtc": "2026-12-23",
-    "note": "Introduces the basis-reduction algorithm now called LLL, as a step in factoring polynomials with rational coefficients; Expert mode's move from the long, nearly parallel public basis to the short one is lattice reduction, and this was the first polynomial-time reduction algorithm for lattices of any dimension."
+    "note": "Introduces the basis-reduction algorithm now called LLL, as its tool for factoring polynomials with rational coefficients; it is the classic algorithm for the lattice reduction that Expert mode describes, turning a long, nearly parallel basis like the public one into a shorter, more nearly orthogonal basis of the same lattice."
   },
   {
     "label": "Good-basis, bad-basis trapdoor (GGH)",
@@ -29,7 +29,7 @@
     "doi": "10.1515/jmc-2015-0016",
     "catalogId": "EP2015-0046",
     "checkedUtc": "2026-12-23",
-    "note": "Collects the published algorithms for solving LWE, reviews the lattice-reduction step several of them need, and estimates the resources each takes for concrete and small-secret instances; Advanced mode's search over all 6,561 toy keys is the simplest such attack, and its scaling table says why a real estimate needs an attack model like the ones costed here."
+    "note": "Collects the published algorithms for solving LWE, reviews the lattice-reduction step several of them need, and estimates the resources each takes for concrete and small-secret instances; Advanced mode's search over all 6,561 toy keys works only at toy size, and its scaling table says why a real estimate needs an attack model like the ones costed here."
   },
   {
     "label": "ML-KEM standard",

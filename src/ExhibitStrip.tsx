@@ -25,7 +25,7 @@ export default function ExhibitStrip({ classic }: { classic: boolean }) {
     <nav className="exhibit-strip" aria-label="Exhibits">
       <ol role="list">
         <li>
-          <a className="exhibit-strip-item" href={classic ? "./" : "#beacon-run"} aria-current={classic ? undefined : "true"}>
+          <a className="exhibit-strip-item" href={classic ? "./#beacon-run" : "#beacon-run"} aria-current={classic ? undefined : "true"}>
             <span className="exhibit-strip-num" aria-hidden="true">{num(0)}</span> Beacon Run
           </a>
         </li>
