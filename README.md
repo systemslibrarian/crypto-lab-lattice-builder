@@ -2,7 +2,7 @@
 
 Start with **Beacon Run**, a short navigation puzzle where changing the basis changes your jumps. The original exhibit remains available with three more ways to play: a three-field signal puzzle, **Vector Flight** navigation missions, and **Basis Match**, a six-round map-identification game. Eight dots ring HOME, the red dot at the centre of a scrambled grid. Straighten the grid with two dials until the dots light up, then take the one nearest HOME.
 
-The exhibit is intentionally honest about its limits: it is an analogy, not an implementation or simulation of ML-KEM. Real ML-KEM uses high-dimensional module-lattice arithmetic and the hardness of learning from noisy relationships.
+The games are intentionally honest about their limits: they are an analogy, not an implementation or simulation of ML-KEM. Real ML-KEM uses high-dimensional module-lattice arithmetic and the hardness of learning from noisy relationships. The advanced section is different: it runs ML-KEM itself, written from scratch and checked against NIST's ACVP vectors (see **The real thing** below).
 
 ## Beacon Run — the default game
 
